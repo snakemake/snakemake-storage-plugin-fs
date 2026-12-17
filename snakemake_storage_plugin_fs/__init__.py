@@ -236,6 +236,12 @@ class StorageObject(
     def store_object(self):
         # Ensure that the object is stored at the location specified by
         # self.query_path.
+        if self.local_path().is_fifo():
+            raise WorkflowError(
+                f"Cannot store {self.local_path()}: it is a named pipe (FIFO), "
+                "not a regular file or directory. Pipe outputs are streams and "
+                "must not be sent to storage."
+            )
         if self.query_path.exists():
             # Clean up the target path
             if self.query_path.is_dir():

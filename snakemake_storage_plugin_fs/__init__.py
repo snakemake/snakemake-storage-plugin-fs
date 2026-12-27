@@ -214,6 +214,11 @@ class StorageObject(
             self.provider.logger.info(
                 f"Creating symlink for on-demand retrieval of {self.query_path}."
             )
+            if not self.query_path.exists():
+                raise WorkflowError(
+                    "Cannot create symlink for on-demand retrieval "
+                    f"of {self.query_path}: it does not exist."
+                )
             os.symlink(
                 # we have to use os.path.relpath here because Path.relative_to
                 # does not allow usage of paths that are in different directories.
@@ -236,6 +241,12 @@ class StorageObject(
     def store_object(self):
         # Ensure that the object is stored at the location specified by
         # self.query_path.
+        if self.local_path().is_fifo():
+            raise WorkflowError(
+                f"Cannot store {self.local_path()}: it is a named pipe (FIFO), "
+                "not a regular file or directory. Pipe outputs are streams and "
+                "must not be sent to storage."
+            )
         if self.query_path.exists():
             # Clean up the target path
             if self.query_path.is_dir():

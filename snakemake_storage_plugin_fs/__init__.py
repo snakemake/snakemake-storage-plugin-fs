@@ -214,6 +214,11 @@ class StorageObject(
             self.provider.logger.info(
                 f"Creating symlink for on-demand retrieval of {self.query_path}."
             )
+            if not self.query_path.exists():
+                raise WorkflowError(
+                    "Cannot create symlink for on-demand retrieval "
+                    f"of {self.query_path}: it does not exist."
+                )
             os.symlink(
                 # we have to use os.path.relpath here because Path.relative_to
                 # does not allow usage of paths that are in different directories.

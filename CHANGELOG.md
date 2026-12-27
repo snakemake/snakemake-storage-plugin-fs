@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.5](https://github.com/snakemake/snakemake-storage-plugin-fs/compare/v1.1.4...v1.1.5) (2026-12-27)
+
+
+### Bug Fixes
+
+* use pixi for release publishing ([f3819f7](https://github.com/snakemake/snakemake-storage-plugin-fs/commit/f3819f7f29be218c98fe2cc42efbced22b886699))
+
 ## [1.1.4](https://github.com/snakemake/snakemake-storage-plugin-fs/compare/v1.1.3...v1.1.4) (2026-12-27)
 
 

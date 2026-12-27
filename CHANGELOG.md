@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.4](https://github.com/snakemake/snakemake-storage-plugin-fs/compare/v1.1.3...v1.1.4) (2026-12-27)
+
+
+### Bug Fixes
+
+* provide proper error message in case of fifos passed to store_object; raise error if query path does not exist upon symlinking ([#42](https://github.com/snakemake/snakemake-storage-plugin-fs/issues/42)) ([6ee17e0](https://github.com/snakemake/snakemake-storage-plugin-fs/commit/6ee17e02a419763d4f3f442a454f241a5ad1a029))
+
 ## [1.1.3](https://github.com/snakemake/snakemake-storage-plugin-fs/compare/v1.1.2...v1.1.3) (2025-10-31)
 
 

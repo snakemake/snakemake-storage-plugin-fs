@@ -1,6 +1,6 @@
 [project]
 name = "snakemake-storage-plugin-fs"
-version = "1.1.6"
+version = "1.1.7"
 description = " A Snakemake storage plugin that reads and writes from a locally mounted filesystem using rsync"
 authors = [{ name = "Johannes Koester", email = "johannes.koester@uni-due.de" }]
 readme = "README.md"

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.7](https://github.com/snakemake/snakemake-storage-plugin-fs/compare/v1.1.6...v1.1.7) (2026-12-30)
+
+
+### Bug Fixes
+
+* fix environment ([0767375](https://github.com/snakemake/snakemake-storage-plugin-fs/commit/076737565932b4af50c2a8dbb12c827b05f534c4))
+
 ## [1.1.6](https://github.com/snakemake/snakemake-storage-plugin-fs/compare/v1.1.5...v1.1.6) (2026-12-30)
 
 

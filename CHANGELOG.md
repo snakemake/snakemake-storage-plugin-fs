@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6](https://github.com/snakemake/snakemake-storage-plugin-fs/compare/v1.1.5...v1.1.6) (2026-12-30)
+
+
+### Bug Fixes
+
+* modernize publishing via twine ([1f0d926](https://github.com/snakemake/snakemake-storage-plugin-fs/commit/1f0d92652c56f1d38998fee453e0f85cfa9a35d9))
+
 ## [1.1.5](https://github.com/snakemake/snakemake-storage-plugin-fs/compare/v1.1.4...v1.1.5) (2026-12-27)
 
 
